@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<style>
+.scam{
+    position: absolute;
+}
+.scam img {
+    width: 275px;
+    display: block;
+}
+.scam button{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+
+
+
+</style>
+<body>
+    <button id="Sbutton" onclick="Reset()">Start Game</button>
+    <p> score: <span id="Score">0</span> </p>
+
+
+    
+    <div class="scam"> <img src="Ad1.png"> <button onclick="Move(this)">X</button></div>
+        
+    <div class="scam"> <img src="Ad1.png"> <button onclick="Move(this)">X</button></div>
+        
+    <div class="scam"> <img src="Ad2.png"> <button onclick="Move(this)">X</button></div>
+        
+    <div class="scam"> <img src="Ad2.png"> <button onclick="Move(this)">X</button></div>
+    
+    <div class="scam"> <img src="Ad3.png"> <button onclick="Move(this)">X</button></div>
+        
+    <div class="scam"> <img src="Ad3.png"> <button onclick="Move(this)">X</button></div>
+        
+    <div class="scam"> <img src="Ad4.png"> <button onclick="Move(this)">X</button></div>
+    
+    <div class="scam"> <img src="Ad4.png"> <button onclick="Move(this)">X</button></div>
+</body>
+
+
+
+<script>
+let score = 0;
+let Start = false;
+let scam = document.querySelectorAll(".scam");
+if(Start===false){
+    scam.forEach(scam => {
+        scam.remove();
+    });
+    score=0
+    document.getElementById("Score").textContent = score;
+} 
+
+function Reset(){
+    Start=true;
+    score=0;
+    document.getElementById("Score").textContent = score;
+    Sbutton.textContent = 'Reset';
+    scam.forEach(scam => {
+        document.body.appendChild(scam);
+        let x = Math.random() * (window.innerWidth - scam.offsetWidth);
+        let y = Math.random() * (window.innerHeight -scam.offsetHeight);
+        scam.style.left = x + "px";
+        scam.style.top = y + "px";})
+        setTimeout(()=> {
+            Start=false;
+            if(Start===false){
+            Sbutton.textContent = 'Start Game'
+            scam.forEach(scam => {
+                scam.remove();
+            });} 
+
+        },  20000);
+        
+    
+    ;}
+    
+
+
+
+
+function Move(button){
+    if (Start === false) {
+        return;
+    }
+    button.parentElement;
+    let scam = button.parentElement;
+    score += 1;
+    document.getElementById("Score").textContent = score;
+    scam.remove();
+    setTimeout(() => {
+        if (Start === false) {
+        return;}
+        document.body.appendChild(scam)
+        let x = Math.random() * (window.innerWidth - scam.offsetWidth);
+        let y = Math.random() * (window.innerHeight -scam.offsetHeight);
+        scam.style.left = x + "px";
+        scam.style.top = y + "px";
+    }, 2000);
+   
+
+}
+
+
+</script>
+</html>

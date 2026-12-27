@@ -1,0 +1,104 @@
+<html>
+<style>
+img{
+    width: 400px;
+    height: 400px;
+}
+p{
+    margin-left: 160px;
+}
+input{
+    margin-left: 90px;
+}
+#Begin{
+    margin-left: 160px;
+}
+
+body{
+    align-content: center;
+}
+</style>
+
+<body>
+<button id="Begin" onclick="Begin()">Click To Start</button>
+<p > <span id="words">Time:</span><span id="number">0</span> </p>
+<img id= "Computer" src="Update1.png" alt="Computer with an update bar"><br><br\>
+<input id="Answer"> <button id="enter" onclick="Submit()">Enter</button>
+
+</body>
+
+
+
+<script>
+let Time = 0;
+let words = document.getElementById("words")
+let StartTime= 0;
+let Start = false;
+let Question = 0;
+let num = 0;
+let BeginButton = document.getElementById("Begin");
+let Computer = document.getElementById("Computer");
+let Answer = document.getElementById("Answer").value;
+function Begin(){
+    StartTime = Date.now();
+    BeginButton.remove();
+    Question = 1;
+    num = 123456
+    let Number = document.getElementById("number").textContent = num
+    words.textContent = "Number: "
+}
+
+
+function Submit(){
+let Answer = document.getElementById("Answer").value;
+if (Question===1 && Answer === "123456"){
+    num = 498146;
+    Computer.src="Update2.png";
+    document.getElementById("number").textContent = num
+    Question += 1;
+}
+
+else if (Question===2 && Answer === "498146"){
+    num = 927351;
+    Computer.src="Update3.png";
+    document.getElementById("number").textContent = num
+    Question += 1;
+}
+else if (Question===3 && Answer === "927351"){
+    num = 836471;
+    Computer.src="Update4.png";
+    document.getElementById("number").textContent = num
+    Question += 1;
+}
+else if (Question===4 && Answer === "836471"){
+    num = 102931;
+    Computer.src="Update5.png";
+    document.getElementById("number").textContent = num
+    Question += 1;
+}
+else if (Question===5 && Answer === "102931"){
+    num = 433108;
+    Computer.src="Update6.png";
+    document.getElementById("number").textContent = num
+    Question += 1;
+}
+else if (Question===6 && Answer === "433108"){
+    num = 509212;
+    Computer.src="Update7.png";
+    document.getElementById("number").textContent = num
+    Question += 1;
+}
+else if (Question===7 && Answer === "509212"){
+    Computer.src="Update8.png";
+    Time = (Date.now() - StartTime) / 1000;
+    num = Time;
+    document.getElementById("number").textContent = num
+    document.body.appendChild(BeginButton);
+    words.textContent = "Time:"
+    
+}
+
+}
+
+</script>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<style>
+    body{
+        background-color: rgb(43, 107, 53);
+        margin-left: 200px;
+        margin-right: 200px;
+    }
+   
+    h1{
+        text-align: center;
+    }
+    h2,h3,h4, h5,h6{
+        text-align: center;
+        font-size: 30px;
+        }
+    p1, p2, p3, p4, p5, p6, p7{
+        font-size: 20px;
+        display: block;
+        border-style: solid;
+        border-color: rgb(0, 0, 0);
+        background-color:rgb(148, 197, 152);
+        }
+    img{
+        margin-left: 250px;
+        width: 400px;
+        }
+    p8{
+        text-align: center;
+        font-size: 60px;
+        color: azure;
+    }
+</style>
+  <head>
+    <title>How Viruse Get Into Your Computer</title>
+  </head>
+  
+  
+  <body>
+    <h6>Types of Viruses</h6>
+    <p7> Ransomware: Accesses your data before locking it away until you pay a ransom
+        <br><br\>Spyware: Collects your data without you knowing
+        <br><br\>Worms: Spreads itself through your network, replicating itself once your computer is infected by it
+        <br><br\>Trojan horse: Hides itself by pretending to be legitimate code used to export files, modify data, or delete files
+        <br><br\>Bots: Can flood a network with activity, causing the network to crash, inject malware or take their credentials
+</p7>
+<iframe
+    src="VirusTypeMatch.html"
+    width="1000"
+    height="570"
+    style="border: none;"
+    allowfullscreen>
+</iframe>
+    <h1>How Viruse Get Into Your Computer</h1>
+    
+    <h2>Phishing</h2>
+    
+    <p1>
+        What is Phishing? Well, it's when someone uses a fake email or texts you an link or file to try 
+        and steal information or spread malware. For example on May 4th 2000 a virus 
+        called the Love Letter Worm was released. It worked by sending people a 
+        email saying to check the Love Letter attached to the email. </p1>
+<br><br> 
+<img src="ILOVEYOU_Email.jpg" alt="Photo of I LOVE YOU email">
+  <br><br>      
+<p2>Shocker the Love letter attached was actually a virus that installed 
+        malware onto the computer. It damaged files, targeted the people's passwords
+        and it would even send the same email to the people in your contacts, making 
+        it look like you sent them the Love Letter. So how can you avoid Phishing? Well, 
+        it's simple if someone attaches something to an email that you didn’t ask for or expect, 
+        it's always better to flag it and just go to the person who sent it and ask them if they 
+        really did send it. Now go delete that random love letter. </p2> <br><br> 
+<img id= "Email" src="ILOVEYOU_Email.jpg" alt="Photo of I LOVE YOU email">
+<button onclick="DeleteEmail()">Delete</button>
+<br><br><br><br>
+<h3>Malvertising</h3>
+<p3>Malvertising is when people use advertisements to spread their malware. This can be 
+    done by putting malware into fake or real ads that are then shown to people. These 
+    ads will try to get you to click their links or download software. For example, some 
+    common types of malvertising use fake software updates, malicious banner ads which display 
+    advertisements that look like they're real or they use pop-ups. Some malvertising can be very 
+    obvious, as it may say click this to win a billion dollars others can be more hidden, like the 
+    ones that say click this to get an update. Let’s see how many bad advertisements you can close 
+    in 30seconds.</p3> <br><br>
+    <iframe
+    src="PopupGame.html"
+    width="1000"
+    height="400"
+    style="border: none;"
+    allowfullscreen>
+</iframe>
+<!-- Add game where you have to close fake ads in 30seconds by clicking on them -->
+ <br><br>
+ <p4>So how can you protect yourself from these attacks? 
+    Use ad blockers, don't click on ads that sound too good to 
+    be true, and keep your software updated so security holes can be patched.</p4>
+
+ <h4>Spoofed Websites</h4>
+ <p5>Spoofed websites are websites designed to steal your information. Typically, 
+    the site looks safe or is close enough to another popular site to get people 
+    to enter their usernames, passwords, etc. For example, there was a website that 
+    impersonated Booking.com that would ask for payment through an unfamiliar URL, 
+    another Spoofed website impersonated Instagram, looking almost identical.  Let's see if you can 
+    guess the spoofed websites off of their URL.</p5>
+    <iframe
+    src="URLquiz.html"
+    width="1000"
+    height="200"
+    style="border: none;"
+    allowfullscreen>
+</iframe>
+    <!-- Add game where Its a quiz on guessing fake urls -->
+<h5>Man-In-The-Middle</h5>
+<p6>A man-in-the-middle attack is done by using a fabricated or public Wi-Fi network, 
+    as the internet traffic isn’t encrypted on the Wi-Fi network, meaning that the cybercriminal 
+    is able to see what you're doing and steal or change data when you're connected to the free 
+    Wi-Fi network. So how can you stop this? Well you can use HTTPS websites and not HTTP websites, 
+    as HTTPS encrypts data. You can also enable two-factor authentication so you get alerted when 
+    someone unusual tries to log in. Lastly, you can avoid using public Wi-Fi. 
+    Go ahead and update you system by entering codes before its to late! </p6>
+     <!-- Add game where you dodge wifi symbol like dinosause game -->
+    <iframe
+    src="UpdateGame.html"
+    width="1000"
+    height="550"
+    style="border: none;"
+    allowfullscreen>
+</iframe>
+<p8>THANK YOU FOR VISTING MY WEBSITE HAVE A GOOD DAY!!!</p8>
+<script>
+    
+    function DeleteEmail(){
+        document.getElementById("Email").src="DeleteEmail.png";
+    }
+</script>
+</body>
+</html>

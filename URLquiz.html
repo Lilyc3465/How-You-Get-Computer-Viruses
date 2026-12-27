@@ -1,0 +1,264 @@
+<html>
+<style>
+body{
+    margin-left: 300px;
+    margin-right: 200px;
+}
+</style>
+
+<body>
+<h1>Click the correct URL</h1>
+<p id="end_score"> score: <span id="Score">0</span> </p>
+<br><br\>
+<button id="S" onclick="Begin()">Click To Start</button>
+<button id="A1" class="Answer" onclick="CheckA1()">googlle.com</button>
+<button id="A2" class="Answer" onclick="CheckA2()">gooogle.com</button>
+<button id="A3" class="Answer" onclick="CheckA3()">google.com</button>
+
+
+
+
+
+</body>
+
+<script>
+let Start = false;
+let Question = 0;
+let Correct = 0;
+let Answer= document.querySelectorAll(".Answer");
+let S = document.getElementById("S");
+let EndScore = document.getElementById("end_score");
+if(Start===false){
+    Answer.forEach(Answer => {
+        Answer.remove();
+    });
+    EndScore.style.visibility = "hidden";
+
+
+}
+
+function Begin(){
+    Correct =0;
+    S.remove();
+    Question = 1;
+    EndScore.style.visibility = "hidden";
+    Answer.forEach(Answer=>{
+        document.body.appendChild(Answer);
+    });
+
+}
+function End(){
+    document.body.appendChild(S);
+    document.getElementById("Score").textContent = Correct;
+    EndScore.style.visibility = "visible";
+    Answer.forEach(Answer => {
+        Answer.remove();
+    });
+
+
+}
+
+function CheckA1(){
+    if (Question===1){
+        Question +=1;
+        Next();
+
+    }
+    else if (Question===2){
+        Question +=1;
+        Next();
+    }
+    else if(Question===3){
+        Question +=1;
+        Correct +=1;
+        Next();
+    }
+    else if (Question===4){
+        Question +=1;
+        Next();
+    }
+    else if (Question===5){
+        Question +=1;
+        Next();
+    }
+    else if (Question===6){
+        Question +=1;
+        Next();
+    }
+    else if (Question===7){
+        Question +=1;
+        Correct +=1;
+        Next();
+    }
+    else if (Question===8){
+        Question +=1;
+        Next();
+    }
+    else if (Question===9){
+        Question +=1;
+        Correct +=1;
+        Next();
+    }
+    else if (Question===10){
+        Question +=1;
+        Next();}
+    else if(Question===11){
+        Next();
+    }
+
+}
+
+function CheckA2(){
+    if (Question===1){
+        Question +=1;
+        Next();
+    }
+    else if (Question===2){
+        Question +=1;
+        Next();
+    }
+    else if (Question===3){
+        Question +=1;
+        Next();
+    }
+    else if (Question===4){
+        Question +=1;
+        Next();
+    }
+    else if (Question===5){
+        Question +=1;
+        Next();
+    }
+    else if (Question===6){
+        Question +=1;
+        Next();
+    }
+    else if (Question===7){
+        Question +=1;
+        Next();
+    }
+    else if (Question===8){
+        Question +=1;
+        Correct +=1;
+        Next();
+    }
+    else if (Question===9){
+        Question +=1;
+        Next();
+    }
+    else if (Question===10){
+        Question +=1;
+        Correct +=1;
+        Next();
+    }
+    else if(Question===11){
+        Next();
+    }
+}
+
+function CheckA3(){
+    if (Question===1){
+        Question +=1;
+        Correct +=1;
+        Next();
+    }
+    else if (Question===2){
+        Question +=1;
+        Next();
+        Correct += 1;
+    }
+    else if (Question===3){
+        Question +=1;
+        Next();
+    }
+    else if (Question===4){
+        Question +=1;
+        Correct +=1;
+        Next();
+    }
+    else if (Question===5){
+        Question +=1;
+        Correct +=1;
+        Next();
+    }
+    else if (Question===6){
+        Question +=1;
+        Correct +=1;
+        Next();
+    }
+    else if (Question===7){
+        Question +=1;
+        Next();
+    }
+    else if (Question===8){
+        Question +=1;
+        Next();
+    }
+    else if (Question===9){
+        Question +=1;
+        Next();
+    }
+    else if (Question===10){
+        Question +=1;
+        Next();
+    }
+    else if(Question===11){
+        Next();
+    }
+
+}
+
+function Next(){
+    if (Question===2){
+        document.getElementById("A1").textContent = "netfilx.com"
+        document.getElementById("A2").textContent = "nextflix.com"
+        document.getElementById("A3").textContent = "netflix.com"
+    }
+    if (Question===3){
+        document.getElementById("A1").textContent = "amazon.com"
+        document.getElementById("A2").textContent = "amazom.com"
+        document.getElementById("A3").textContent = "amazone.com"
+    }
+    if (Question===4){
+        document.getElementById("A1").textContent = "facebooks.com"
+        document.getElementById("A2").textContent = "faceboook.com"
+        document.getElementById("A3").textContent = "facebook.com"
+    }
+    if (Question===5){
+        document.getElementById("A1").textContent = "youttube.com"
+        document.getElementById("A2").textContent = "yotube.com"
+        document.getElementById("A3").textContent = "youtube.com"
+    }
+    if (Question===6){
+        document.getElementById("A1").textContent = "blocket.com"
+        document.getElementById("A2").textContent = "blookte.com"
+        document.getElementById("A3").textContent = "blooket.com"
+    }
+    if (Question===7){
+        document.getElementById("A1").textContent = "github.com"
+        document.getElementById("A2").textContent = "gifthub.com"
+        document.getElementById("A3").textContent = "gethub.com"
+    }
+    if (Question===8){
+        document.getElementById("A1").textContent = "tictok.com"
+        document.getElementById("A2").textContent = "tiktok.com"
+        document.getElementById("A3").textContent = "tiktoc.com"
+    }
+    if (Question===9){
+        document.getElementById("A1").textContent = "wikipedia.com"
+        document.getElementById("A2").textContent = "wikiapedia.com"
+        document.getElementById("A3").textContent = "wikipadia.com"
+    }
+    if (Question===10){
+        document.getElementById("A1").textContent = "reditt.com"
+        document.getElementById("A2").textContent = "reddit.com"
+        document.getElementById("A3").textContent = "redit.com"
+    }
+    if (Question===11){
+        End();
+    }
+}
+
+
+</script>
+</html>

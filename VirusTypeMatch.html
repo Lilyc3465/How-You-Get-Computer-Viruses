@@ -1,0 +1,98 @@
+<html>
+<style>
+#Match, .box{
+    display: inline-block;
+}
+#Match{
+    width: 300px;
+    height: 300px;
+}
+
+#Example{
+    width: 900px;
+    height: 170px;
+}
+#box1{
+    display: block;
+    position: relative;
+    top: -190px;
+}
+
+#box2{
+    display: block;
+    position: relative;
+    top: -145px;
+}
+#box3{
+    display: block;
+    position: relative;
+    top: -100px;
+}
+#box4{
+    display: block;
+    position: relative;
+    top: -60px;
+}
+#box5{
+    display: block;
+    position: relative;
+    top: -15px;
+}
+ p{
+    font-size: 20px;
+ }
+</style>
+
+<body>
+<img id="Match" src="MatchUp.png">
+
+<id class="box">
+    <input id="box1">
+    <input id="box2">
+    <input id="box3">
+    <input id="box4">
+    <input id="box5">
+</id>
+<button onclick="CheckAnswers()">Enter Answers</button>
+<p1><b>Correct: <span id="Right">0</span>/5</b></p1><br><br\>
+<p><b>Example options below. Please enter the number of the example into the type you think it is.</b></p>
+
+<img id="Example" src="Examples.png">
+</body>
+
+<script>
+let Correct = 0;
+
+function CheckAnswers(){
+    Correct = 0;
+    let Answer1 = document.getElementById("box1").value;
+    let Answer2 = document.getElementById("box2").value;
+    let Answer3 = document.getElementById("box3").value;
+    let Answer4 = document.getElementById("box4").value;
+    let Answer5 = document.getElementById("box5").value;
+    if(Answer1==="2"){
+        Correct +=1
+    }
+    if(Answer2==="5"){
+        Correct +=1
+    }
+    if(Answer3==="1"){
+        Correct +=1
+    }
+    if(Answer4==="3"){
+        Correct +=1
+    }
+    if(Answer5==="4"){
+        Correct +=1
+    }
+
+
+
+
+    document.getElementById("Right").textContent=Correct;
+}
+
+
+
+</script>
+</html>
