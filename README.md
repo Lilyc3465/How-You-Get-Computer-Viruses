@@ -7,6 +7,7 @@ Alternatively, download the repository files and open the main HTML file in a we
 
 Credits: 
 Image of ILOVEYOU_Email.png gotten from website: Unknown. (2012, July 16). I love you virus. Saba Najvee’s Blog. http://sabanaljayvee.blogspot.com/
+Images AD1.png, AD2.png, AD3.png, AD4.png were made using images from Canva. (2025). Canva. Canva. https://www.canva.com/ combined with photos I took of my cats and a photo I took of a duck
 
 Help with code form chat gpt inculdes: 
 Time = (Date.now() - StartTime) / 1000; in UpdateGame.html help with having a timer go as player completes the game
